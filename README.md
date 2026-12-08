@@ -1,12 +1,14 @@
 # Generador de Operaciones
 
-**Herramienta de escritorio que genera, al instante y con la dificultad que elijas, sumas, restas, multiplicaciones y divisiones exactas, en formato vertical, para practicar el cálculo con personas adultas.** Números grandes, colores por posición, sin conexión y sin guardar datos de nadie.
+**Herramienta de escritorio que genera, al instante y con la dificultad que elijas, sumas, restas, multiplicaciones y divisiones exactas, en formato vertical, para practicar el cálculo.** Números grandes, colores por posición, sin conexión y sin guardar datos de nadie.
 
 ## El contexto, la idea y la solución
 
-**El contexto.** Lo desarrollé durante mis prácticas para usarlo en un taller de cálculo con personas adultas que tuvieron una escolaridad deficiente o que nunca fueron a la escuela. El taller tenía muchas actividades; esta herramienta cubre solo una de ellas, la de practicar operaciones y lograr que todas las personas participaran. No sustituye a las demás actividades ni pretende ser la única forma de trabajar.
+**El contexto.** Lo desarrollé durante mis prácticas, cuando necesité una herramienta para un taller de cálculo con personas adultas que habían tenido una escolaridad deficiente o que nunca habían estudiado. Ese es el contexto en el que nació y en el que lo usé, pero el programa no está hecho exclusivamente para ese público: es un generador de operaciones, y cualquiera que quiera practicar cálculo con el nivel de dificultad que necesite podría usarlo, también en otros contextos, como el trabajo con niños que están aprendiendo a calcular. Eso sí, hasta ahora solo lo he usado en ese taller.
 
-**El problema.** Con la pizarra, cada operación había que pensarla, escribirla, esperar la participación y borrarla, y todo eso se llevaba parte del poco tiempo de cada sesión. Además, el nivel no era el mismo para todas las personas, y en las operaciones más largas, como una multiplicación de dos cifras por dos cifras, quien facilitaba tenía que detenerse a calcular el resultado para poder orientar a quien participaba.
+El taller tenía muchas actividades. Esta herramienta cubre solo una de ellas, la de practicar operaciones y lograr que todas las personas participaran. No sustituye a las demás actividades ni pretende ser la única forma de trabajar.
+
+**El problema.** Con la pizarra, cada operación había que pensarla, escribirla, esperar la participación y borrarla, y todo eso se llevaba parte del poco tiempo de cada sesión. Además, el nivel no era el mismo para todas las personas que participaban, y en las operaciones más largas, como una multiplicación de dos cifras por dos cifras, quien facilitaba tenía que detenerse a calcular el resultado para poder orientar a quien participaba.
 
 **La idea.** Poder pedir, con una sola tecla, una operación nueva ya ajustada a la persona que participa en ese momento, y que quien facilita tenga el resultado a mano sin detenerse a calcular.
 
@@ -24,14 +26,27 @@ La participación fue buena: todas las personas intervenían. Creo que parte de 
 
 ## Referencias visuales
 
-![Generador de Operaciones con una operación en formato vertical, colores por posición de cada cifra y el resultado oculto.](docs/captura.png)
+Las capturas muestran las cuatro operaciones y los dos tiempos de cada ejercicio. En todas se ven, arriba, los controles (cifras, operación y valor máximo), la cuadrícula de letras a los lados y el código de letras junto al botón.
 
-<details>
-<summary>Ver otra captura</summary>
+![Generador de Operaciones con la suma 28 + 97 y el resultado oculto.](docs/operaciones-1-suma-oculto.png)
 
-![Generador de Operaciones mostrando el resultado de la operación.](docs/captura-resultado.png)
+**Suma, resultado oculto.** Con el primer Enter aparecen los dos números y el operador (aquí `28 + 97`), y la línea queda vacía. Junto al botón, el código `abe` le da a quien facilita la respuesta de antemano (1 = a, 2 = b, 5 = e, es decir, 125).
 
-</details>
+![Generador de Operaciones con la suma 28 + 97 y el resultado 125 revelado.](docs/operaciones-2-suma-resultado.png)
+
+**Suma, resultado revelado.** El segundo Enter muestra el resultado, `125`, con los colores por posición: centenas en verde, decenas en rojo y unidades en azul.
+
+![Generador de Operaciones con la resta 15763 − 735 y el resultado 15028.](docs/operaciones-3-resta.png)
+
+**Resta con números grandes.** `15763 − 735 = 15028`, con 5 y 3 cifras y valor máximo 99999. El ciclo de colores se repite cada tres posiciones, y en el código de letras el 0 se marca con `?` (`ae?bh`).
+
+![Generador de Operaciones con la multiplicación 63 × 3 y el resultado 189.](docs/operaciones-4-multiplicacion.png)
+
+**Multiplicación.** `63 × 3 = 189`, con 2 y 1 cifras. Los números se alinean a la derecha, de modo que las unidades quedan siempre en la misma columna.
+
+![Generador de Operaciones con la división 128 ÷ 64 y el resultado 2.](docs/operaciones-5-division.png)
+
+**División exacta.** `128 ÷ 64 = 2`, con 3 y 2 cifras y valor máximo 150. La división siempre es exacta, sin residuo.
 
 ## Descarga (Windows)
 
@@ -116,7 +131,7 @@ CHANGELOG.md · LICENSE · THIRD_PARTY_NOTICES.md · AGENTS.md
 
 ## Proyecto hermano
 
-Del mismo taller nació el [Generador de Sílabas](https://github.com/begsbenny/generador-silabas), para la parte de lectoescritura.
+Nació en el mismo contexto el [Generador de Sílabas](https://github.com/begsbenny/generador-silabas), para la parte de lectoescritura.
 
 ## Licencia
 
