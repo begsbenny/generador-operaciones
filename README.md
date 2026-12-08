@@ -1,6 +1,6 @@
 # Generador de Operaciones
 
-Herramienta de escritorio que genera al instante, según los parámetros elegidos, sumas, restas, multiplicaciones y divisiones exactas en formato vertical para practicar cálculo. Números grandes, colores por valor posicional, sin conexión y sin guardar datos.
+Herramienta de escritorio que genera al instante, según los parámetros elegidos, sumas, restas, multiplicaciones y divisiones exactas en formato vertical para practicar cálculo. Números grandes, colores por valor posicional y sin conexión.
 
 ## El contexto, la idea y la solución
 
@@ -61,13 +61,11 @@ Si solo quieres usar el programa, sin instalar Python:
 - **Letras:** junto al botón aparece el resultado escrito en letras (1 = a … 9 = i; el 0 se marca con `?`), y a los lados hay una cuadrícula de 3×3 con las letras de la a a la i. Con ellas, quien facilita conoce el resultado de antemano y puede orientar a la persona que participa.
 - **Zoom:** rueda del ratón para agrandar o reducir el texto (tamaño inicial 72).
 
-**Privacidad:** el programa funciona sin conexión y no guarda ni envía datos de quienes participan.
-
 ## Detalles de diseño
 
 - **Lógica separada de la interfaz.** Generar operaciones e interpretar lo que se escribe en los campos es Python puro (`logic.py`), sin ninguna dependencia visual, así que se prueba con tests automáticos sin abrir ventanas. La ventana (`gui.py`) solo recoge los controles, pide la operación y la dibuja.
 - **Campos tolerantes.** Si un campo está vacío o es inválido, el programa lo completa; si solo se indica el valor máximo, deduce las cifras. En la división, el divisor no puede tener más cifras que el dividendo, y el valor máximo siempre se mantiene dentro del rango que permiten las cifras.
-- **División construida, no adivinada.** En lugar de probar números al azar hasta que alguno divida exacto, se elige el divisor y luego un cociente que deje el dividendo dentro del rango de cifras y de valor máximo. Así la división es siempre exacta y la generación es eficiente. Si los parámetros no permiten ninguna división, falla con un error claro en lugar de bloquearse.
+- **División construida, no adivinada.** Se elige el divisor y un cociente que mantenga el dividendo dentro del rango de cifras y del valor máximo; el dividendo se obtiene al multiplicarlos. Así, las divisiones generadas son exactas por construcción.
 - **Posición estable.** Las filas reservan el ancho del resultado más largo posible con los parámetros elegidos, y la raya mide solo la fila más ancha de la operación actual. Por eso la operación no se desplaza ni parpadea al generar la siguiente mientras no cambies las cifras, el valor máximo o la operación.
 - **Fuente monoespaciada.** Los números usan una fuente monoespaciada para que las cifras queden alineadas en columnas, con colores por posición para distinguir unidades, decenas y centenas a simple vista.
 - **Sin variables globales.** Todo el estado (operación actual, si se espera el resultado, tamaño del texto) vive en la clase `OperacionesApp`.
