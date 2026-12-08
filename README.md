@@ -4,7 +4,7 @@ Herramienta de escritorio que genera al instante, según los parámetros elegido
 
 ## El contexto, la idea y la solución
 
-**Contexto.** Surgió durante mis prácticas como una de las actividades prácticas dentro de un taller de cálculo con personas adultas cuya trayectoria escolar se vio interrumpida o limitada por trabajo temprano, situaciones familiares o falta de acompañamiento. Aunque puede emplearse en otros espacios o con otras poblaciones, hasta ahora solo se ha usado en ese taller, como una dinámica más entre muchas otras.
+**Contexto.** Surgió durante mis prácticas como una dinámica dentro de un taller de cálculo con personas adultas cuya trayectoria escolar se vio interrumpida o limitada por diferentes situaciones. Aunque puede emplearse en otros espacios o con otras poblaciones, hasta ahora solo se ha usado en ese taller, como una actividad más entre muchas otras.
 
 **Problema.** Plantear operaciones en la pizarra, esperar respuestas y borrar tomaba parte del tiempo de sesión, el nivel difería entre participantes y, en cálculos más largos, quien facilitaba debía detenerse a resolver mentalmente para orientar.
 
