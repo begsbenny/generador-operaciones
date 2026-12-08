@@ -1,28 +1,22 @@
 # Generador de Operaciones
 
-**Herramienta de escritorio que genera, al instante y con la dificultad que elijas, sumas, restas, multiplicaciones y divisiones exactas, en formato vertical, para practicar el cálculo.** Números grandes, colores por posición, sin conexión y sin guardar datos de nadie.
+Herramienta de escritorio que genera al instante, según los parámetros elegidos, sumas, restas, multiplicaciones y divisiones exactas en formato vertical para practicar cálculo. Números grandes, colores por valor posicional, sin conexión y sin guardar datos.
 
 ## El contexto, la idea y la solución
 
-**El contexto.** Lo desarrollé durante mis prácticas, cuando necesité una herramienta para un taller de cálculo con personas adultas que habían tenido una escolaridad deficiente o que nunca habían estudiado. Ese es el contexto en el que nació y en el que lo usé, pero el programa no está hecho exclusivamente para ese público: es un generador de operaciones, y cualquiera que quiera practicar cálculo con el nivel de dificultad que necesite podría usarlo, también en otros contextos, como el trabajo con niños que están aprendiendo a calcular. Eso sí, hasta ahora solo lo he usado en ese taller.
+**Contexto.** Surgió durante mis prácticas como una de las actividades prácticas dentro de un taller de cálculo con personas adultas cuya trayectoria escolar se vio interrumpida o limitada por trabajo temprano, situaciones familiares o falta de acompañamiento. Aunque puede emplearse en otros espacios o con otras poblaciones, hasta ahora solo se ha usado en ese taller, como una dinámica más entre muchas otras.
 
-El taller tenía muchas actividades. Esta herramienta cubre solo una de ellas, la de practicar operaciones y lograr que todas las personas participaran. No sustituye a las demás actividades ni pretende ser la única forma de trabajar.
+**Problema.** Plantear operaciones en la pizarra, esperar respuestas y borrar tomaba parte del tiempo de sesión, el nivel difería entre participantes y, en cálculos más largos, quien facilitaba debía detenerse a resolver mentalmente para orientar.
 
-**El problema.** Con la pizarra, cada operación había que pensarla, escribirla, esperar la participación y borrarla, y todo eso se llevaba parte del poco tiempo de cada sesión. Además, el nivel no era el mismo para todas las personas que participaban, y en las operaciones más largas, como una multiplicación de dos cifras por dos cifras, quien facilitaba tenía que detenerse a calcular el resultado para poder orientar a quien participaba.
+**Idea.** Generar con una sola tecla una operación ajustada a quien participa en ese momento y ofrecer apoyo visual discreto para que quien facilite conozca el resultado de antemano sin cortar el ritmo.
 
-**La idea.** Poder pedir, con una sola tecla, una operación nueva ya ajustada a la persona que participa en ese momento, y que quien facilita tenga el resultado a mano sin detenerse a calcular.
+**Solución.** Una aplicación de escritorio con formato vertical familiar y controles rápidos para definir cifras, operación y valor máximo, acompañada de guías de letras laterales y junto al botón para facilitar la orientación.
 
-**La solución.** Una aplicación de escritorio con una pantalla muy simple: la operación en formato vertical, como se escribe en la pizarra, y unos pocos controles para cambiar la dificultad. Elegir cuántas cifras tiene cada número, la operación y el valor máximo permite subir o bajar el nivel en segundos. Junto al botón hay un código en letras que permite conocer el resultado de antemano.
-
-> **Estado: versión 1.1.1.** Desarrollada y probada en Windows. Lo que cuento sobre su uso en el taller son observaciones de la práctica, no resultados de un estudio.
+> Estado: versión 1.1.1. Probada en Windows. Lo indicado sobre su uso responde a observaciones de práctica, no a resultados de un estudio.
 
 ## Cómo se usó en el taller
 
-La operación se generaba en dos tiempos. Con el primer Enter aparecían los dos números y el operador, y la persona que participaba trabajaba con ellos. El siguiente Enter mostraba la respuesta. La dificultad se ajustaba según quién fuera a participar, cambiando las cifras y el valor máximo, y se podían generar operaciones nuevas de forma rápida.
-
-La cuadrícula y el código de letras servían para quien facilitaba: como ya conocía el resultado, podía orientar a las personas sin detener el ritmo para calcular.
-
-La participación fue buena: todas las personas intervenían. Creo que parte de ese interés se debió a la novedad de usar una herramienta tecnológica, algo distinto de la pizarra de siempre. Es una observación de la práctica, no la medición de un estudio.
+Las operaciones se mostraban en dos momentos: primero los números y el operador con el resultado oculto, y luego la respuesta. Las cifras y el valor máximo se ajustaban sobre la marcha según la persona que participaba, mientras la cuadrícula y el código de letras permitían orientar sin detener la dinámica. La participación fue activa, favorecida también por el uso de una herramienta distinta a la pizarra de siempre.
 
 ## Referencias visuales
 
